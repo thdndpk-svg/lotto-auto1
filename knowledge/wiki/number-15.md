@@ -1,7 +1,7 @@
 ---
 type: entity
-created: 2026-11-18
-updated: 2026-11-18
+created: 2026-11-25
+updated: 2026-11-25
 sources: ["data/lotto.csv"]
 aliases: ["15", "15번"]
 ---
@@ -10,7 +10,7 @@ aliases: ["15", "15번"]
 
 - 전체 출현: 170회
 - 최근 출현: 3회
-- 지식그물 점수: 53.17
+- 지식그물 점수: 53.97
 
 ## 자주 연결된 패턴
 - [[pattern-ending-dup-1|끝수 중복 1개]] — 81회

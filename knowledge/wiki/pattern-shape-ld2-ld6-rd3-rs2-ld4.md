@@ -1,7 +1,7 @@
 ---
 type: concept
-created: 2026-11-18
-updated: 2026-11-18
+created: 2026-11-25
+updated: 2026-11-25
 sources: ["data/lotto.csv"]
 aliases: ["선패턴 LD2 > LD6 > RD3 > RS2 > LD4"]
 ---

@@ -1,56 +1,56 @@
 {
-  "generatedAt": "2026-11-18T11:15:31",
-  "drawCount": 1250,
+  "generatedAt": "2026-11-25T12:15:12",
+  "drawCount": 1251,
   "pageCount": 109,
   "changedCount": 108,
   "insights": {
-    "drawCount": 1250,
+    "drawCount": 1251,
     "topNumbers": [
       {
         "number": 18,
-        "score": 70.36,
-        "count": 182,
+        "score": 70.17,
+        "count": 183,
         "recentCount": 7
       },
       {
         "number": 13,
-        "score": 66.24,
+        "score": 63.14,
         "count": 184,
-        "recentCount": 6
-      },
-      {
-        "number": 38,
-        "score": 64.33,
-        "count": 175,
-        "recentCount": 6
+        "recentCount": 5
       },
       {
         "number": 34,
-        "score": 62.4,
+        "score": 62.22,
         "count": 188,
         "recentCount": 4
       },
       {
         "number": 16,
-        "score": 62.35,
+        "score": 61.28,
         "count": 173,
         "recentCount": 5
       },
       {
+        "number": 38,
+        "score": 60.67,
+        "count": 175,
+        "recentCount": 5
+      },
+      {
         "number": 27,
-        "score": 57.76,
+        "score": 57.96,
         "count": 184,
         "recentCount": 3
       },
       {
-        "number": 31,
-        "score": 57.19,
-        "count": 171,
+        "number": 19,
+        "score": 57.48,
+        "count": 172,
         "recentCount": 4
       },
       {
         "number": 24,
-        "score": 56.12,
+        "score": 56.56,
         "count": 169,
         "recentCount": 4
       }
@@ -67,14 +67,14 @@
         "key": "ending-dup-1",
         "slug": "pattern-ending-dup-1",
         "label": "끝수 중복 1개",
-        "count": 599,
-        "recentCount": 8
+        "count": 600,
+        "recentCount": 9
       },
       {
         "key": "consecutive-1",
         "slug": "pattern-consecutive-1",
         "label": "연속수 1개",
-        "count": 492,
+        "count": 493,
         "recentCount": 10
       },
       {
@@ -88,22 +88,22 @@
         "key": "odd-even-3-3",
         "slug": "pattern-odd-even-3-3",
         "label": "홀짝 3:3",
-        "count": 415,
-        "recentCount": 3
+        "count": 416,
+        "recentCount": 4
       },
       {
         "key": "low-high-3-3",
         "slug": "pattern-low-high-3-3",
         "label": "저고 3:3",
-        "count": 413,
-        "recentCount": 9
+        "count": 414,
+        "recentCount": 10
       },
       {
         "key": "sum-150-179",
         "slug": "pattern-sum-150-179",
         "label": "번호합 150-179",
-        "count": 335,
-        "recentCount": 5
+        "count": 336,
+        "recentCount": 6
       },
       {
         "key": "odd-even-4-2",
@@ -180,25 +180,32 @@
         "allCount": 464
       },
       {
-        "key": "odd-even-2-4",
-        "slug": "pattern-odd-even-2-4",
-        "label": "홀짝 2:4",
+        "key": "low-high-3-3",
+        "slug": "pattern-low-high-3-3",
+        "label": "저고 3:3",
         "count": 10,
-        "allCount": 285
+        "allCount": 414
       },
       {
         "key": "consecutive-1",
         "slug": "pattern-consecutive-1",
         "label": "연속수 1개",
         "count": 10,
-        "allCount": 492
+        "allCount": 493
       },
       {
-        "key": "ending-dup-2",
-        "slug": "pattern-ending-dup-2",
-        "label": "끝수 중복 2개",
+        "key": "odd-even-2-4",
+        "slug": "pattern-odd-even-2-4",
+        "label": "홀짝 2:4",
         "count": 9,
-        "allCount": 329
+        "allCount": 285
+      },
+      {
+        "key": "ending-dup-1",
+        "slug": "pattern-ending-dup-1",
+        "label": "끝수 중복 1개",
+        "count": 9,
+        "allCount": 600
       },
       {
         "key": "consecutive-0",
@@ -208,25 +215,18 @@
         "allCount": 602
       },
       {
-        "key": "low-high-3-3",
-        "slug": "pattern-low-high-3-3",
-        "label": "저고 3:3",
-        "count": 9,
-        "allCount": 413
-      },
-      {
-        "key": "ending-dup-1",
-        "slug": "pattern-ending-dup-1",
-        "label": "끝수 중복 1개",
+        "key": "ending-dup-2",
+        "slug": "pattern-ending-dup-2",
+        "label": "끝수 중복 2개",
         "count": 8,
-        "allCount": 599
+        "allCount": 329
       },
       {
-        "key": "low-high-4-2",
-        "slug": "pattern-low-high-4-2",
-        "label": "저고 4:2",
+        "key": "sum-150-179",
+        "slug": "pattern-sum-150-179",
+        "label": "번호합 150-179",
         "count": 6,
-        "allCount": 283
+        "allCount": 336
       }
     ]
   }

@@ -1,7 +1,7 @@
 ---
 type: entity
-created: 2026-11-18
-updated: 2026-11-18
+created: 2026-11-25
+updated: 2026-11-25
 sources: ["data/lotto.csv"]
 aliases: ["31", "31번"]
 ---
@@ -9,8 +9,8 @@ aliases: ["31", "31번"]
 # 31번
 
 - 전체 출현: 171회
-- 최근 출현: 4회
-- 지식그물 점수: 57.19
+- 최근 출현: 3회
+- 지식그물 점수: 54.39
 
 ## 자주 연결된 패턴
 - [[pattern-consecutive-0|연속수 0개]] — 86회

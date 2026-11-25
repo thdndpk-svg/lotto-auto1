@@ -1,7 +1,7 @@
 ---
 type: entity
-created: 2026-11-18
-updated: 2026-11-18
+created: 2026-11-25
+updated: 2026-11-25
 sources: ["data/lotto.csv"]
 aliases: ["09", "9번"]
 ---
@@ -10,7 +10,7 @@ aliases: ["09", "9번"]
 
 - 전체 출현: 137회
 - 최근 출현: 1회
-- 지식그물 점수: 38.23
+- 지식그물 점수: 38.28
 
 ## 자주 연결된 패턴
 - [[pattern-consecutive-1|연속수 1개]] — 60회

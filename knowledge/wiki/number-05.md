@@ -1,7 +1,7 @@
 ---
 type: entity
-created: 2026-11-18
-updated: 2026-11-18
+created: 2026-11-25
+updated: 2026-11-25
 sources: ["data/lotto.csv"]
 aliases: ["05", "5번"]
 ---
@@ -10,7 +10,7 @@ aliases: ["05", "5번"]
 
 - 전체 출현: 155회
 - 최근 출현: 2회
-- 지식그물 점수: 47.06
+- 지식그물 점수: 46.94
 
 ## 자주 연결된 패턴
 - [[pattern-front-05|앞번호 05번]] — 97회

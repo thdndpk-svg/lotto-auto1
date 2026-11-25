@@ -1,93 +1,93 @@
 {
-  "generated_at": "2026-11-18T11:15:30",
-  "target_date": "2026-11-18",
-  "latest_draw_no_at_analysis": 1250,
-  "latest_draw_date_at_analysis": "2026-11-14",
+  "generated_at": "2026-11-25T12:15:10",
+  "target_date": "2026-11-25",
+  "latest_draw_no_at_analysis": 1251,
+  "latest_draw_date_at_analysis": "2026-11-21",
   "candidates": 20000,
   "seed": 18,
   "feedback_snapshot": {
-    "observationCount": 19,
+    "observationCount": 20,
     "virtualExperienceCount": 100,
-    "updatedAt": "2026-11-18T11:15:26",
-    "recentAverageMatch": 1.4,
+    "updatedAt": "2026-11-25T12:15:05",
+    "recentAverageMatch": 1.3,
     "topNumbers": [
       {
         "number": 23,
-        "bias": 0.1227
+        "bias": 0.1209
       },
       {
         "number": 2,
-        "bias": 0.1104
-      },
-      {
-        "number": 16,
-        "bias": 0.1048
+        "bias": 0.1087
       },
       {
         "number": 20,
-        "bias": 0.0937
+        "bias": 0.0923
+      },
+      {
+        "number": 16,
+        "bias": 0.0852
       },
       {
         "number": 4,
-        "bias": 0.075
+        "bias": 0.0739
       },
       {
         "number": 36,
-        "bias": 0.0674
+        "bias": 0.0664
       },
       {
         "number": 25,
-        "bias": 0.0546
+        "bias": 0.0538
       },
       {
-        "number": 11,
-        "bias": 0.0534
+        "number": 18,
+        "bias": 0.0504
       }
     ],
     "weakNumbers": [
       {
         "number": 3,
-        "bias": -0.3182
+        "bias": -0.3494
       },
       {
         "number": 30,
-        "bias": -0.2691
-      },
-      {
-        "number": 40,
-        "bias": -0.2258
+        "bias": -0.2651
       },
       {
         "number": 15,
-        "bias": -0.2098
+        "bias": -0.2247
       },
       {
         "number": 44,
-        "bias": -0.1852
+        "bias": -0.1824
+      },
+      {
+        "number": 40,
+        "bias": -0.1774
+      },
+      {
+        "number": 13,
+        "bias": -0.163
+      },
+      {
+        "number": 31,
+        "bias": -0.1622
       },
       {
         "number": 35,
-        "bias": -0.1479
-      },
-      {
-        "number": 45,
-        "bias": -0.1326
-      },
-      {
-        "number": 42,
-        "bias": -0.1306
+        "bias": -0.1457
       }
     ],
     "topFactors": [
       {
         "key": "feedback",
         "label": "피드백학습",
-        "bias": -0.1604
+        "bias": -0.1516
       },
       {
         "key": "knowledge_net",
         "label": "지식그물",
-        "bias": -0.7678
+        "bias": -0.7774
       },
       {
         "key": "consecutive",
@@ -129,64 +129,64 @@
       {
         "key": "consecutive",
         "label": "연속수",
-        "bias": 0.4048
+        "bias": 0.4043
       },
       {
         "key": "low_high",
         "label": "고저",
-        "bias": 0.3295
+        "bias": 0.3341
       },
       {
         "key": "ending",
         "label": "끝수",
-        "bias": 0.2839
+        "bias": 0.3011
       },
       {
         "key": "odd_even",
         "label": "홀짝",
-        "bias": 0.2097
+        "bias": 0.2193
       },
       {
         "key": "shape",
         "label": "선패턴",
-        "bias": 0.1822
+        "bias": 0.1756
       },
       {
         "key": "sum",
         "label": "번호합",
-        "bias": 0.152
+        "bias": 0.1334
       },
       {
         "key": "overdue",
         "label": "미출현",
-        "bias": 0.0336
+        "bias": 0.0369
       }
     ],
     "weakStrategies": [
       {
         "key": "recent_hot",
         "label": "최근상위",
-        "bias": -0.2119
-      },
-      {
-        "key": "skip",
-        "label": "건너뛰기",
-        "bias": -0.0511
-      },
-      {
-        "key": "frequency",
-        "label": "전체빈도",
-        "bias": -0.05
+        "bias": -0.2105
       },
       {
         "key": "recent",
         "label": "최근흐름",
-        "bias": -0.0498
+        "bias": -0.0544
+      },
+      {
+        "key": "skip",
+        "label": "건너뛰기",
+        "bias": -0.0343
+      },
+      {
+        "key": "frequency",
+        "label": "전체빈도",
+        "bias": -0.0311
       },
       {
         "key": "knowledge",
         "label": "지식그물",
-        "bias": -0.0223
+        "bias": -0.0216
       },
       {
         "key": "same_date",
@@ -196,12 +196,12 @@
       {
         "key": "front",
         "label": "앞번호",
-        "bias": 0.0158
+        "bias": 0.0189
       },
       {
         "key": "overdue",
         "label": "미출현",
-        "bias": 0.0336
+        "bias": 0.0369
       }
     ],
     "topPatterns": [
@@ -209,57 +209,57 @@
         "key": "odd-even-2-4",
         "label": "홀짝 2:4",
         "slug": "pattern-odd-even-2-4",
-        "bias": 0.478
+        "bias": 0.4708
       },
       {
         "key": "consecutive-1",
         "label": "연속수 1개",
         "slug": "pattern-consecutive-1",
-        "bias": 0.4008
+        "bias": 0.4498
       },
       {
         "key": "ending-dup-2",
         "label": "끝수 중복 2개",
         "slug": "pattern-ending-dup-2",
-        "bias": 0.3653
+        "bias": 0.3598
       },
       {
         "key": "sum-120-149",
         "label": "번호합 120-149",
         "slug": "pattern-sum-120-149",
-        "bias": 0.3258
+        "bias": 0.2929
       },
       {
         "key": "low-high-4-2",
         "label": "저고 4:2",
         "slug": "pattern-low-high-4-2",
-        "bias": 0.2516
+        "bias": 0.2478
       },
       {
         "key": "low-high-2-4",
         "label": "저고 2:4",
         "slug": "pattern-low-high-2-4",
-        "bias": 0.2507
+        "bias": 0.2469
       },
       {
         "key": "sum-150-179",
         "label": "번호합 150-179",
         "slug": "pattern-sum-150-179",
-        "bias": 0.1868
+        "bias": 0.239
       },
       {
-        "key": "front-02",
-        "label": "앞번호 02번",
-        "slug": "pattern-front-02",
-        "bias": 0.1703
+        "key": "ending-dup-1",
+        "label": "끝수 중복 1개",
+        "slug": "pattern-ending-dup-1",
+        "bias": 0.1876
       }
     ],
     "strategyAudit": {
-      "generated_at": "2026-11-18T11:15:26",
+      "generated_at": "2026-11-25T12:15:05",
       "sample": 100,
       "draws": [
-        1151,
-        1250
+        1152,
+        1251
       ],
       "top_n": 15,
       "baseline_hits": 2.0,
@@ -268,97 +268,97 @@
           "type": "combo",
           "samples": 100,
           "avg_fit": 0.725,
-          "recent_fit": 0.765,
+          "recent_fit": 0.81,
           "baseline_fit": 0.52,
-          "bias": 0.2927
+          "bias": 0.3104
         },
         "frequency": {
           "type": "number",
           "samples": 100,
-          "avg_hits": 1.88,
-          "recent_hits": 1.8,
+          "avg_hits": 1.91,
+          "recent_hits": 2.1,
           "baseline_hits": 2.0,
-          "bias": -0.0464
+          "bias": -0.0209
         },
         "front": {
           "type": "combo",
           "samples": 100,
           "avg_fit": 0.535,
-          "recent_fit": 0.546,
+          "recent_fit": 0.535,
           "baseline_fit": 0.52,
-          "bias": 0.0243
+          "bias": 0.0205
         },
         "knowledge": {
           "type": "combo",
           "samples": 100,
-          "avg_fit": 0.496,
+          "avg_fit": 0.497,
           "recent_fit": 0.522,
           "baseline_fit": 0.52,
-          "bias": -0.022
+          "bias": -0.0213
         },
         "overdue": {
           "type": "number",
           "samples": 100,
-          "avg_hits": 2.13,
-          "recent_hits": 1.8,
+          "avg_hits": 2.15,
+          "recent_hits": 1.9,
           "baseline_hits": 2.0,
-          "bias": 0.0272
+          "bias": 0.0386
         },
         "recent": {
           "type": "number",
           "samples": 100,
-          "avg_hits": 1.77,
+          "avg_hits": 1.75,
           "recent_hits": 2.3,
           "baseline_hits": 2.0,
-          "bias": -0.0511
+          "bias": -0.0569
         },
         "same_date": {
           "type": "number",
           "samples": 100,
           "avg_hits": 2.04,
-          "recent_hits": 1.5,
+          "recent_hits": 1.6,
           "baseline_hits": 2.0,
-          "bias": -0.016
+          "bias": -0.0104
         },
         "shape": {
           "type": "combo",
           "samples": 100,
           "avg_fit": 0.631,
-          "recent_fit": 0.714,
+          "recent_fit": 0.688,
           "baseline_fit": 0.52,
-          "bias": 0.182
+          "bias": 0.1721
         },
         "skip": {
           "type": "number",
           "samples": 100,
-          "avg_hits": 1.83,
-          "recent_hits": 2.3,
+          "avg_hits": 1.82,
+          "recent_hits": 2.5,
           "baseline_hits": 2.0,
-          "bias": -0.0334
+          "bias": -0.0252
         },
         "consecutive": {
           "type": "combo",
           "samples": 100,
           "avg_fit": 0.831,
-          "recent_fit": 0.791,
+          "recent_fit": 0.792,
           "baseline_fit": 0.52,
-          "bias": 0.4039
+          "bias": 0.4041
         },
         "low_high": {
           "type": "combo",
           "samples": 100,
-          "avg_fit": 0.737,
+          "avg_fit": 0.741,
           "recent_fit": 0.84,
           "baseline_fit": 0.52,
-          "bias": 0.3336
+          "bias": 0.3366
         },
         "odd_even": {
           "type": "combo",
           "samples": 100,
-          "avg_fit": 0.67,
-          "recent_fit": 0.687,
+          "avg_fit": 0.678,
+          "recent_fit": 0.708,
           "baseline_fit": 0.52,
-          "bias": 0.2091
+          "bias": 0.2245
         },
         "pair": {
           "type": "combo",
@@ -380,98 +380,100 @@
           "type": "combo",
           "samples": 100,
           "avg_fit": 0.642,
-          "recent_fit": 0.567,
+          "recent_fit": 0.537,
           "baseline_fit": 0.52,
-          "bias": 0.1353
+          "bias": 0.1234
         }
       }
     },
     "latestEvent": {
-      "event_id": "2026-11-11T10:27:20_1250",
-      "created_at": "2026-11-15T09:02:46",
-      "recommendation_target_date": "2026-11-11",
-      "recommendation_generated_at": "2026-11-11T10:27:20",
-      "analysis_latest_draw_no": 1249,
-      "draw_no": 1250,
-      "draw_date": "2026-11-14",
+      "event_id": "2026-11-18T11:15:30_1251",
+      "created_at": "2026-11-22T09:34:43",
+      "recommendation_target_date": "2026-11-18",
+      "recommendation_generated_at": "2026-11-18T11:15:30",
+      "analysis_latest_draw_no": 1250,
+      "draw_no": 1251,
+      "draw_date": "2026-11-21",
       "winning_numbers": [
-        1,
-        5,
+        14,
         18,
-        23,
-        27,
-        28
+        19,
+        29,
+        40,
+        45
       ],
-      "bonus": 8,
+      "bonus": 1,
       "winning_profile": {
-        "sum": 102,
-        "odd": 4,
+        "sum": 165,
+        "odd": 3,
         "low": 3,
         "ending_dup": 1,
         "consecutive": 1,
-        "front": 1
+        "front": 14
       },
       "winning_patterns": [
-        "sum-090-119",
-        "odd-even-4-2",
+        "sum-150-179",
+        "odd-even-3-3",
         "low-high-3-3",
         "ending-dup-1",
         "consecutive-1",
-        "front-01",
-        "shape-RS4-LD3-LD3-RS4-RS1"
+        "front-14",
+        "shape-LD4-RS1-LD6-RD5-LD3"
       ],
       "combo_results": [
         {
           "rank": 1,
           "numbers": [
             3,
-            19,
-            22,
-            25,
-            27,
-            42
+            11,
+            18,
+            31,
+            34,
+            40
           ],
           "matched_numbers": [
-            27
+            18,
+            40
           ],
-          "match_count": 1,
+          "match_count": 2,
           "bonus_match": false,
           "label": "낙첨",
           "profile": {
-            "sum": 138,
-            "odd": 4,
+            "sum": 137,
+            "odd": 3,
             "low": 3,
             "ending_dup": 1,
             "consecutive": 0,
             "front": 3
           },
           "distance": {
-            "sum": 36,
+            "sum": 28,
             "odd": 0,
             "low": 0,
             "ending_dup": 0,
             "consecutive": 1,
-            "front": 2
+            "front": 11
           }
         },
         {
           "rank": 2,
           "numbers": [
             3,
-            13,
-            19,
-            27,
-            38,
-            40
+            7,
+            18,
+            31,
+            40,
+            43
           ],
           "matched_numbers": [
-            27
+            18,
+            40
           ],
-          "match_count": 1,
+          "match_count": 2,
           "bonus_match": false,
           "label": "낙첨",
           "profile": {
-            "sum": 140,
+            "sum": 142,
             "odd": 4,
             "low": 3,
             "ending_dup": 1,
@@ -479,174 +481,178 @@
             "front": 3
           },
           "distance": {
-            "sum": 38,
-            "odd": 0,
+            "sum": 23,
+            "odd": 1,
             "low": 0,
             "ending_dup": 0,
             "consecutive": 1,
-            "front": 2
+            "front": 11
           }
         },
         {
           "rank": 3,
           "numbers": [
             3,
-            13,
+            14,
             15,
-            30,
-            38,
-            42
+            31,
+            34,
+            38
           ],
-          "matched_numbers": [],
-          "match_count": 0,
+          "matched_numbers": [
+            14
+          ],
+          "match_count": 1,
           "bonus_match": false,
           "label": "낙첨",
           "profile": {
-            "sum": 141,
+            "sum": 135,
             "odd": 3,
             "low": 3,
             "ending_dup": 1,
-            "consecutive": 0,
+            "consecutive": 1,
             "front": 3
           },
           "distance": {
-            "sum": 39,
-            "odd": 1,
+            "sum": 30,
+            "odd": 0,
             "low": 0,
             "ending_dup": 0,
-            "consecutive": 1,
-            "front": 2
+            "consecutive": 0,
+            "front": 11
           }
         },
         {
           "rank": 4,
           "numbers": [
             3,
-            15,
-            22,
-            30,
-            31,
-            42
+            13,
+            18,
+            32,
+            34,
+            37
           ],
-          "matched_numbers": [],
-          "match_count": 0,
+          "matched_numbers": [
+            18
+          ],
+          "match_count": 1,
           "bonus_match": false,
           "label": "낙첨",
           "profile": {
-            "sum": 143,
+            "sum": 137,
             "odd": 3,
             "low": 3,
             "ending_dup": 1,
-            "consecutive": 1,
+            "consecutive": 0,
             "front": 3
           },
           "distance": {
-            "sum": 41,
-            "odd": 1,
+            "sum": 28,
+            "odd": 0,
             "low": 0,
             "ending_dup": 0,
-            "consecutive": 0,
-            "front": 2
+            "consecutive": 1,
+            "front": 11
           }
         },
         {
           "rank": 5,
           "numbers": [
             3,
-            12,
-            15,
-            27,
-            38,
-            43
+            13,
+            16,
+            24,
+            37,
+            40
           ],
           "matched_numbers": [
-            27
+            40
           ],
           "match_count": 1,
           "bonus_match": false,
           "label": "낙첨",
           "profile": {
-            "sum": 138,
-            "odd": 4,
+            "sum": 133,
+            "odd": 3,
             "low": 3,
             "ending_dup": 1,
             "consecutive": 0,
             "front": 3
           },
           "distance": {
-            "sum": 36,
+            "sum": 32,
             "odd": 0,
             "low": 0,
             "ending_dup": 0,
             "consecutive": 1,
-            "front": 2
+            "front": 11
           }
         }
       ],
-      "best_match": 1,
+      "best_match": 2,
       "best_bonus_match": false,
       "best_label": "낙첨",
       "causes": [
-        "최고 일치 1개로 5등권 미달",
-        "번호합 범위 이탈: 추천 138~143, 당첨 102",
-        "앞번호 불일치: 당첨 첫번호 01번",
-        "미포함 당첨번호: 01 05 18 23 28"
+        "최고 일치 2개로 5등권 미달",
+        "번호합 범위 이탈: 추천 133~142, 당첨 165",
+        "앞번호 불일치: 당첨 첫번호 14번",
+        "미포함 당첨번호: 19 29 45"
       ],
       "hit_factors": [
-        "홀짝비율 적중 축: 홀수 4개",
+        "홀짝비율 적중 축: 홀수 3개",
         "저/고 비율 적중 축: 저번호 3개"
       ],
       "recommended_numbers": {
         "3": 5,
-        "19": 2,
-        "22": 2,
-        "25": 1,
-        "27": 3,
-        "42": 3,
+        "11": 1,
+        "18": 3,
+        "31": 3,
+        "34": 3,
+        "40": 3,
+        "7": 1,
+        "43": 1,
+        "14": 1,
+        "15": 1,
+        "38": 1,
         "13": 2,
-        "38": 3,
-        "40": 1,
-        "15": 3,
-        "30": 2,
-        "31": 1,
-        "12": 1,
-        "43": 1
+        "32": 1,
+        "37": 2,
+        "16": 1,
+        "24": 1
       },
       "recommended_patterns": {
         "sum-120-149": 5,
-        "odd-even-4-2": 3,
+        "odd-even-3-3": 4,
         "low-high-3-3": 5,
         "ending-dup-1": 5,
         "consecutive-0": 4,
         "front-03": 5,
-        "shape-RD4-LD5-RS3-RS2-RD3": 1,
-        "shape-RD4-LD2-RD2-LD5-RS2": 1,
-        "odd-even-3-3": 2,
-        "shape-RD4-LD6-RD3-RD2-RS4": 1,
+        "shape-RD2-SD1-LD3-RS3-LD2": 1,
+        "odd-even-4-2": 1,
+        "shape-RS4-LD5-LD3-RD3-LD5": 1,
         "consecutive-1": 1,
-        "shape-LD4-SD1-RD2-RS1-RD5": 1,
-        "shape-RD3-LD5-RD6-LD5-LD3": 1
+        "shape-RD5-LD6-RD4-RS3-LD4": 1,
+        "shape-RD4-LD3-SD2-RS2-LD5": 1,
+        "shape-RD4-LD5-RD2-LD3-RS3": 1
       },
       "winning_not_recommended": [
-        1,
-        5,
-        18,
-        23,
-        28
+        19,
+        29,
+        45
       ],
       "factor_effect": {
-        "number": -1.1642,
-        "line_shape": -1.1169,
-        "front": -1.3191,
-        "sum": -1.4498,
-        "odd_even": -1.4139,
-        "low_high": -1.5925,
-        "ending": -1.5715,
-        "consecutive": -1.5413,
-        "pair": -1.7194,
-        "recent_hot": -1.0908,
-        "knowledge_net": -0.8704,
-        "feedback": -0.624
+        "number": -0.4794,
+        "line_shape": -0.509,
+        "front": -0.5663,
+        "sum": -0.6147,
+        "odd_even": -0.6643,
+        "low_high": -0.684,
+        "ending": -0.6765,
+        "consecutive": -0.655,
+        "pair": -0.7369,
+        "recent_hot": -0.595,
+        "knowledge_net": -0.3842,
+        "feedback": -0.2695
       }
     }
   },
@@ -654,81 +660,81 @@
     {
       "rank": 1,
       "numbers": [
-        3,
-        11,
+        6,
+        13,
         18,
         31,
         34,
-        40
+        43
       ],
-      "score": 71.67,
+      "score": 73.02,
       "parts": {
-        "number": 29.49,
-        "line_shape": 7.5,
-        "front": 6.04,
-        "sum": 8.59,
-        "odd_even": 6.2,
-        "low_high": 4.56,
-        "ending": 4.51,
+        "number": 31.65,
+        "line_shape": 8.33,
+        "front": 5.11,
+        "sum": 7.73,
+        "odd_even": 6.22,
+        "low_high": 4.57,
+        "ending": 4.53,
         "consecutive": 3.72,
         "pair": 3.93,
         "recent_hot": 2.38,
-        "knowledge_net": 3.01,
-        "feedback": 1.76,
+        "knowledge_net": 3.2,
+        "feedback": 1.89,
         "history_penalty": -0.0
       }
     },
     {
       "rank": 2,
       "numbers": [
-        3,
-        7,
+        6,
+        13,
         18,
-        31,
-        40,
-        43
+        33,
+        34,
+        39
       ],
-      "score": 71.47,
+      "score": 72.05,
       "parts": {
-        "number": 29.1,
-        "line_shape": 9.61,
-        "front": 6.04,
-        "sum": 7.88,
-        "odd_even": 4.95,
-        "low_high": 4.56,
-        "ending": 4.51,
-        "consecutive": 3.72,
+        "number": 30.03,
+        "line_shape": 9.17,
+        "front": 5.11,
+        "sum": 8.12,
+        "odd_even": 6.22,
+        "low_high": 4.57,
+        "ending": 4.53,
+        "consecutive": 3.04,
         "pair": 3.93,
         "recent_hot": 2.38,
-        "knowledge_net": 2.99,
-        "feedback": 1.8,
+        "knowledge_net": 3.07,
+        "feedback": 1.98,
         "history_penalty": -0.0
       }
     },
     {
       "rank": 3,
       "numbers": [
-        3,
-        14,
-        15,
-        31,
-        34,
-        38
+        6,
+        13,
+        18,
+        27,
+        37,
+        40
       ],
-      "score": 71.32,
+      "score": 71.94,
       "parts": {
-        "number": 28.3,
-        "line_shape": 9.29,
-        "front": 6.04,
-        "sum": 8.2,
-        "odd_even": 6.2,
-        "low_high": 4.56,
-        "ending": 4.51,
-        "consecutive": 3.04,
+        "number": 31.67,
+        "line_shape": 6.35,
+        "front": 5.11,
+        "sum": 8.51,
+        "odd_even": 6.22,
+        "low_high": 4.57,
+        "ending": 4.53,
+        "consecutive": 3.72,
         "pair": 3.93,
         "recent_hot": 2.38,
-        "knowledge_net": 3.03,
-        "feedback": 1.81,
+        "knowledge_net": 3.16,
+        "feedback": 1.87,
         "history_penalty": -0.0
       }
     },
@@ -738,24 +744,24 @@
         3,
         13,
         18,
-        32,
-        34,
-        37
+        27,
+        31,
+        44
       ],
-      "score": 71.11,
+      "score": 71.83,
       "parts": {
-        "number": 27.86,
-        "line_shape": 8.34,
-        "front": 6.04,
-        "sum": 8.59,
-        "odd_even": 6.2,
-        "low_high": 4.56,
-        "ending": 4.51,
+        "number": 31.55,
+        "line_shape": 7.49,
+        "front": 6.05,
+        "sum": 7.9,
+        "odd_even": 4.95,
+        "low_high": 4.57,
+        "ending": 4.53,
         "consecutive": 3.72,
         "pair": 3.93,
         "recent_hot": 2.38,
-        "knowledge_net": 3.11,
-        "feedback": 1.81,
+        "knowledge_net": 3.07,
+        "feedback": 1.76,
         "history_penalty": -0.0
       }
     },
@@ -764,25 +770,25 @@
       "numbers": [
         3,
         13,
-        16,
-        24,
-        37,
-        40
+        20,
+        31,
+        34,
+        38
       ],
-      "score": 70.99,
+      "score": 71.43,
       "parts": {
-        "number": 30.13,
-        "line_shape": 6.8,
-        "front": 6.04,
-        "sum": 7.8,
-        "odd_even": 6.2,
-        "low_high": 4.56,
-        "ending": 4.51,
+        "number": 29.37,
+        "line_shape": 7.27,
+        "front": 6.05,
+        "sum": 8.49,
+        "odd_even": 6.22,
+        "low_high": 4.57,
+        "ending": 4.53,
         "consecutive": 3.72,
         "pair": 3.93,
         "recent_hot": 2.38,
-        "knowledge_net": 3.08,
-        "feedback": 1.77,
+        "knowledge_net": 3.13,
+        "feedback": 1.79,
         "history_penalty": -0.0
       }
     }
