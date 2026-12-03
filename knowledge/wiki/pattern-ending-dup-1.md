@@ -1,7 +1,7 @@
 ---
 type: concept
-created: 2026-11-25
-updated: 2026-11-25
+created: 2026-12-03
+updated: 2026-12-03
 sources: ["data/lotto.csv"]
 aliases: ["끝수 중복 1개"]
 ---
@@ -9,7 +9,7 @@ aliases: ["끝수 중복 1개"]
 # 끝수 중복 1개
 
 - 전체 출현: 600회
-- 최근 출현: 9회
+- 최근 출현: 8회
 
 ## 강하게 연결된 번호
 - [[number-34|34번]] — 101회

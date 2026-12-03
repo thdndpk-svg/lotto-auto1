@@ -1,7 +1,7 @@
 ---
 type: entity
-created: 2026-11-25
-updated: 2026-11-25
+created: 2026-12-03
+updated: 2026-12-03
 sources: ["data/lotto.csv"]
 aliases: ["14", "14번"]
 ---
@@ -10,7 +10,7 @@ aliases: ["14", "14번"]
 
 - 전체 출현: 174회
 - 최근 출현: 2회
-- 지식그물 점수: 51.97
+- 지식그물 점수: 52.00
 
 ## 자주 연결된 패턴
 - [[pattern-ending-dup-1|끝수 중복 1개]] — 76회

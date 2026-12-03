@@ -1,26 +1,26 @@
 ---
 type: entity
-created: 2026-11-25
-updated: 2026-11-25
+created: 2026-12-03
+updated: 2026-12-03
 sources: ["data/lotto.csv"]
 aliases: ["23", "23번"]
 ---
 
 # 23번
 
-- 전체 출현: 151회
-- 최근 출현: 4회
-- 지식그물 점수: 52.48
+- 전체 출현: 152회
+- 최근 출현: 5회
+- 지식그물 점수: 56.04
 
 ## 자주 연결된 패턴
-- [[pattern-consecutive-0|연속수 0개]] — 92회
+- [[pattern-consecutive-0|연속수 0개]] — 93회
 - [[pattern-ending-dup-1|끝수 중복 1개]] — 70회
-- [[pattern-odd-even-4-2|홀짝 4:2]] — 61회
+- [[pattern-odd-even-4-2|홀짝 4:2]] — 62회
 - [[pattern-sum-120-149|번호합 120-149]] — 61회
 - [[pattern-low-high-3-3|저고 3:3]] — 54회
-- [[pattern-sum-150-179|번호합 150-179]] — 45회
-- [[pattern-low-high-2-4|저고 2:4]] — 43회
-- [[pattern-ending-dup-2|끝수 중복 2개]] — 41회
+- [[pattern-sum-150-179|번호합 150-179]] — 46회
+- [[pattern-low-high-2-4|저고 2:4]] — 44회
+- [[pattern-ending-dup-2|끝수 중복 2개]] — 42회
 - [[pattern-odd-even-3-3|홀짝 3:3]] — 40회
 - [[pattern-consecutive-1|연속수 1개]] — 39회
 
@@ -29,10 +29,10 @@ aliases: ["23", "23번"]
 - [[number-16]] — 24회
 - [[number-15]] — 23회
 - [[number-43]] — 22회
+- [[number-44]] — 22회
 - [[number-20]] — 21회
 - [[number-35]] — 21회
 - [[number-01]] — 21회
-- [[number-34]] — 21회
 
 ## 관련
 - [[lotto-history-knowledge-summary]]

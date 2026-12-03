@@ -1,7 +1,7 @@
 ---
 type: concept
-created: 2026-11-25
-updated: 2026-11-25
+created: 2026-12-03
+updated: 2026-12-03
 sources: ["data/lotto.csv"]
 aliases: ["홀짝 2:4"]
 ---
@@ -9,7 +9,7 @@ aliases: ["홀짝 2:4"]
 # 홀짝 2:4
 
 - 전체 출현: 285회
-- 최근 출현: 9회
+- 최근 출현: 8회
 
 ## 강하게 연결된 번호
 - [[number-34|34번]] — 64회

@@ -1,28 +1,28 @@
 ---
 type: entity
-created: 2026-11-25
-updated: 2026-11-25
+created: 2026-12-03
+updated: 2026-12-03
 sources: ["data/lotto.csv"]
 aliases: ["28", "28번"]
 ---
 
 # 28번
 
-- 전체 출현: 160회
-- 최근 출현: 3회
-- 지식그물 점수: 52.99
+- 전체 출현: 161회
+- 최근 출현: 4회
+- 지식그물 점수: 56.97
 
 ## 자주 연결된 패턴
-- [[pattern-consecutive-0|연속수 0개]] — 84회
+- [[pattern-consecutive-0|연속수 0개]] — 85회
 - [[pattern-ending-dup-1|끝수 중복 1개]] — 79회
 - [[pattern-sum-120-149|번호합 120-149]] — 64회
 - [[pattern-consecutive-1|연속수 1개]] — 60회
 - [[pattern-odd-even-3-3|홀짝 3:3]] — 57회
-- [[pattern-low-high-2-4|저고 2:4]] — 55회
+- [[pattern-low-high-2-4|저고 2:4]] — 56회
 - [[pattern-low-high-3-3|저고 3:3]] — 48회
 - [[pattern-odd-even-2-4|홀짝 2:4]] — 47회
 - [[pattern-ending-dup-0|끝수 중복 0개]] — 45회
-- [[pattern-sum-150-179|번호합 150-179]] — 42회
+- [[pattern-sum-150-179|번호합 150-179]] — 43회
 
 ## 자주 같이 나온 번호
 - [[number-01]] — 31회
@@ -31,8 +31,8 @@ aliases: ["28", "28번"]
 - [[number-30]] — 23회
 - [[number-34]] — 23회
 - [[number-42]] — 23회
+- [[number-19]] — 22회
 - [[number-02]] — 22회
-- [[number-43]] — 21회
 
 ## 관련
 - [[lotto-history-knowledge-summary]]

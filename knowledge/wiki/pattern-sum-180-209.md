@@ -1,7 +1,7 @@
 ---
 type: concept
-created: 2026-11-25
-updated: 2026-11-25
+created: 2026-12-03
+updated: 2026-12-03
 sources: ["data/lotto.csv"]
 aliases: ["번호합 180-209"]
 ---

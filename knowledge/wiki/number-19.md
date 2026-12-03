@@ -1,27 +1,27 @@
 ---
 type: entity
-created: 2026-11-25
-updated: 2026-11-25
+created: 2026-12-03
+updated: 2026-12-03
 sources: ["data/lotto.csv"]
 aliases: ["19", "19번"]
 ---
 
 # 19번
 
-- 전체 출현: 172회
+- 전체 출현: 173회
 - 최근 출현: 4회
-- 지식그물 점수: 57.48
+- 지식그물 점수: 58.84
 
 ## 자주 연결된 패턴
 - [[pattern-ending-dup-1|끝수 중복 1개]] — 90회
-- [[pattern-consecutive-0|연속수 0개]] — 82회
+- [[pattern-consecutive-0|연속수 0개]] — 83회
 - [[pattern-sum-120-149|번호합 120-149]] — 75회
 - [[pattern-consecutive-1|연속수 1개]] — 72회
-- [[pattern-odd-even-4-2|홀짝 4:2]] — 64회
+- [[pattern-odd-even-4-2|홀짝 4:2]] — 65회
 - [[pattern-low-high-3-3|저고 3:3]] — 61회
 - [[pattern-low-high-4-2|저고 4:2]] — 54회
 - [[pattern-odd-even-3-3|홀짝 3:3]] — 53회
-- [[pattern-ending-dup-2|끝수 중복 2개]] — 41회
+- [[pattern-ending-dup-2|끝수 중복 2개]] — 42회
 - [[pattern-sum-090-119|번호합 090-119]] — 41회
 
 ## 자주 같이 나온 번호

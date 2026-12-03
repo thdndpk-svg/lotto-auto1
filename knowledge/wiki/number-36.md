@@ -1,7 +1,7 @@
 ---
 type: entity
-created: 2026-11-25
-updated: 2026-11-25
+created: 2026-12-03
+updated: 2026-12-03
 sources: ["data/lotto.csv"]
 aliases: ["36", "36번"]
 ---
@@ -9,8 +9,8 @@ aliases: ["36", "36번"]
 # 36번
 
 - 전체 출현: 166회
-- 최근 출현: 3회
-- 지식그물 점수: 52.53
+- 최근 출현: 2회
+- 지식그물 점수: 49.50
 
 ## 자주 연결된 패턴
 - [[pattern-consecutive-0|연속수 0개]] — 84회
