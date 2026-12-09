@@ -1,7 +1,7 @@
 ---
 type: entity
-created: 2026-12-03
-updated: 2026-12-03
+created: 2026-12-09
+updated: 2026-12-09
 sources: ["data/lotto.csv"]
 aliases: ["03", "3번"]
 ---
@@ -10,7 +10,7 @@ aliases: ["03", "3번"]
 
 - 전체 출현: 172회
 - 최근 출현: 0회
-- 지식그물 점수: 44.86
+- 지식그물 점수: 45.10
 
 ## 자주 연결된 패턴
 - [[pattern-front-03|앞번호 03번]] — 132회

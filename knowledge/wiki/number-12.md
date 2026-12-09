@@ -1,26 +1,26 @@
 ---
 type: entity
-created: 2026-12-03
-updated: 2026-12-03
+created: 2026-12-09
+updated: 2026-12-09
 sources: ["data/lotto.csv"]
 aliases: ["12", "12번"]
 ---
 
 # 12번
 
-- 전체 출현: 180회
-- 최근 출현: 1회
-- 지식그물 점수: 50.99
+- 전체 출현: 181회
+- 최근 출현: 2회
+- 지식그물 점수: 54.83
 
 ## 자주 연결된 패턴
 - [[pattern-ending-dup-1|끝수 중복 1개]] — 95회
-- [[pattern-consecutive-0|연속수 0개]] — 92회
-- [[pattern-sum-120-149|번호합 120-149]] — 73회
+- [[pattern-consecutive-0|연속수 0개]] — 93회
+- [[pattern-sum-120-149|번호합 120-149]] — 74회
 - [[pattern-consecutive-1|연속수 1개]] — 70회
 - [[pattern-low-high-3-3|저고 3:3]] — 58회
-- [[pattern-low-high-4-2|저고 4:2]] — 57회
+- [[pattern-low-high-4-2|저고 4:2]] — 58회
 - [[pattern-odd-even-3-3|홀짝 3:3]] — 57회
-- [[pattern-ending-dup-2|끝수 중복 2개]] — 52회
+- [[pattern-ending-dup-2|끝수 중복 2개]] — 53회
 - [[pattern-odd-even-2-4|홀짝 2:4]] — 47회
 - [[pattern-sum-090-119|번호합 090-119]] — 47회
 

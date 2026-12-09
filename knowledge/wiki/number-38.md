@@ -1,7 +1,7 @@
 ---
 type: entity
-created: 2026-12-03
-updated: 2026-12-03
+created: 2026-12-09
+updated: 2026-12-09
 sources: ["data/lotto.csv"]
 aliases: ["38", "38번"]
 ---
@@ -10,7 +10,7 @@ aliases: ["38", "38번"]
 
 - 전체 출현: 175회
 - 최근 출현: 5회
-- 지식그물 점수: 60.59
+- 지식그물 점수: 60.58
 
 ## 자주 연결된 패턴
 - [[pattern-ending-dup-1|끝수 중복 1개]] — 82회

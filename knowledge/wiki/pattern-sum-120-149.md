@@ -1,14 +1,14 @@
 ---
 type: concept
-created: 2026-12-03
-updated: 2026-12-03
+created: 2026-12-09
+updated: 2026-12-09
 sources: ["data/lotto.csv"]
 aliases: ["번호합 120-149"]
 ---
 
 # 번호합 120-149
 
-- 전체 출현: 464회
+- 전체 출현: 465회
 - 최근 출현: 11회
 
 ## 강하게 연결된 번호
@@ -17,13 +17,13 @@ aliases: ["번호합 120-149"]
 - [[number-19|19번]] — 75회
 - [[number-27|27번]] — 75회
 - [[number-15|15번]] — 75회
+- [[number-12|12번]] — 74회
 - [[number-07|07번]] — 74회
-- [[number-12|12번]] — 73회
 - [[number-18|18번]] — 71회
 - [[number-17|17번]] — 69회
+- [[number-20|20번]] — 69회
 - [[number-24|24번]] — 69회
 - [[number-25|25번]] — 68회
-- [[number-20|20번]] — 68회
 
 ## 관련
 - [[lotto-history-knowledge-summary]]

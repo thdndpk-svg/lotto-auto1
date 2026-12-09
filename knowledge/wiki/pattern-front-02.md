@@ -1,7 +1,7 @@
 ---
 type: concept
-created: 2026-12-03
-updated: 2026-12-03
+created: 2026-12-09
+updated: 2026-12-09
 sources: ["data/lotto.csv"]
 aliases: ["앞번호 02번"]
 ---
@@ -9,7 +9,7 @@ aliases: ["앞번호 02번"]
 # 앞번호 02번
 
 - 전체 출현: 134회
-- 최근 출현: 4회
+- 최근 출현: 3회
 
 ## 강하게 연결된 번호
 - [[number-02|02번]] — 134회

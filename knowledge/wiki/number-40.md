@@ -1,7 +1,7 @@
 ---
 type: entity
-created: 2026-12-03
-updated: 2026-12-03
+created: 2026-12-09
+updated: 2026-12-09
 sources: ["data/lotto.csv"]
 aliases: ["40", "40번"]
 ---
@@ -9,8 +9,8 @@ aliases: ["40", "40번"]
 # 40번
 
 - 전체 출현: 175회
-- 최근 출현: 3회
-- 지식그물 점수: 55.14
+- 최근 출현: 2회
+- 지식그물 점수: 52.11
 
 ## 자주 연결된 패턴
 - [[pattern-consecutive-0|연속수 0개]] — 88회

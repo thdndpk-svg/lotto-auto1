@@ -1,38 +1,38 @@
 ---
 type: entity
-created: 2026-12-03
-updated: 2026-12-03
+created: 2026-12-09
+updated: 2026-12-09
 sources: ["data/lotto.csv"]
 aliases: ["41", "41번"]
 ---
 
 # 41번
 
-- 전체 출현: 151회
-- 최근 출현: 1회
-- 지식그물 점수: 42.72
+- 전체 출현: 152회
+- 최근 출현: 2회
+- 지식그물 점수: 45.93
 
 ## 자주 연결된 패턴
 - [[pattern-ending-dup-1|끝수 중복 1개]] — 75회
-- [[pattern-consecutive-0|연속수 0개]] — 68회
+- [[pattern-consecutive-0|연속수 0개]] — 69회
 - [[pattern-consecutive-1|연속수 1개]] — 59회
 - [[pattern-sum-150-179|번호합 150-179]] — 57회
 - [[pattern-odd-even-4-2|홀짝 4:2]] — 52회
 - [[pattern-low-high-2-4|저고 2:4]] — 52회
 - [[pattern-odd-even-3-3|홀짝 3:3]] — 51회
 - [[pattern-low-high-3-3|저고 3:3]] — 48회
-- [[pattern-sum-120-149|번호합 120-149]] — 46회
-- [[pattern-ending-dup-2|끝수 중복 2개]] — 41회
+- [[pattern-sum-120-149|번호합 120-149]] — 47회
+- [[pattern-ending-dup-2|끝수 중복 2개]] — 42회
 
 ## 자주 같이 나온 번호
-- [[number-16]] — 25회
+- [[number-16]] — 26회
 - [[number-30]] — 23회
+- [[number-12]] — 23회
 - [[number-40]] — 22회
 - [[number-39]] — 22회
 - [[number-45]] — 22회
-- [[number-12]] — 22회
 - [[number-01]] — 21회
-- [[number-34]] — 21회
+- [[number-20]] — 21회
 
 ## 관련
 - [[lotto-history-knowledge-summary]]

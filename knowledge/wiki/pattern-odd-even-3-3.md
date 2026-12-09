@@ -1,7 +1,7 @@
 ---
 type: concept
-created: 2026-12-03
-updated: 2026-12-03
+created: 2026-12-09
+updated: 2026-12-09
 sources: ["data/lotto.csv"]
 aliases: ["홀짝 3:3"]
 ---
@@ -9,7 +9,7 @@ aliases: ["홀짝 3:3"]
 # 홀짝 3:3
 
 - 전체 출현: 416회
-- 최근 출현: 4회
+- 최근 출현: 3회
 
 ## 강하게 연결된 번호
 - [[number-01|01번]] — 68회

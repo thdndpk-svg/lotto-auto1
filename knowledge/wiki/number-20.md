@@ -1,26 +1,26 @@
 ---
 type: entity
-created: 2026-12-03
-updated: 2026-12-03
+created: 2026-12-09
+updated: 2026-12-09
 sources: ["data/lotto.csv"]
 aliases: ["20", "20번"]
 ---
 
 # 20번
 
-- 전체 출현: 172회
+- 전체 출현: 173회
 - 최근 출현: 3회
-- 지식그물 점수: 54.13
+- 지식그물 점수: 54.57
 
 ## 자주 연결된 패턴
 - [[pattern-ending-dup-1|끝수 중복 1개]] — 90회
-- [[pattern-consecutive-0|연속수 0개]] — 86회
-- [[pattern-sum-120-149|번호합 120-149]] — 68회
+- [[pattern-consecutive-0|연속수 0개]] — 87회
+- [[pattern-sum-120-149|번호합 120-149]] — 69회
 - [[pattern-consecutive-1|연속수 1개]] — 67회
 - [[pattern-low-high-3-3|저고 3:3]] — 61회
 - [[pattern-odd-even-3-3|홀짝 3:3]] — 54회
 - [[pattern-odd-even-2-4|홀짝 2:4]] — 54회
-- [[pattern-low-high-4-2|저고 4:2]] — 48회
+- [[pattern-low-high-4-2|저고 4:2]] — 49회
 - [[pattern-sum-150-179|번호합 150-179]] — 42회
 - [[pattern-ending-dup-0|끝수 중복 0개]] — 41회
 
