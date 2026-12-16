@@ -1,7 +1,7 @@
 ---
 type: concept
-created: 2026-12-09
-updated: 2026-12-09
+created: 2026-12-16
+updated: 2026-12-16
 sources: ["data/lotto.csv"]
 aliases: ["끝수 중복 2개"]
 ---
@@ -9,7 +9,7 @@ aliases: ["끝수 중복 2개"]
 # 끝수 중복 2개
 
 - 전체 출현: 331회
-- 최근 출현: 9회
+- 최근 출현: 8회
 
 ## 강하게 연결된 번호
 - [[number-13|13번]] — 64회

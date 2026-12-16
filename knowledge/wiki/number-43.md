@@ -1,27 +1,27 @@
 ---
 type: entity
-created: 2026-12-09
-updated: 2026-12-09
+created: 2026-12-16
+updated: 2026-12-16
 sources: ["data/lotto.csv"]
 aliases: ["43", "43번"]
 ---
 
 # 43번
 
-- 전체 출현: 167회
+- 전체 출현: 168회
 - 최근 출현: 4회
-- 지식그물 점수: 55.76
+- 지식그물 점수: 56.00
 
 ## 자주 연결된 패턴
-- [[pattern-consecutive-0|연속수 0개]] — 76회
+- [[pattern-consecutive-0|연속수 0개]] — 77회
+- [[pattern-ending-dup-1|끝수 중복 1개]] — 73회
 - [[pattern-consecutive-1|연속수 1개]] — 73회
-- [[pattern-ending-dup-1|끝수 중복 1개]] — 72회
 - [[pattern-sum-150-179|번호합 150-179]] — 68회
 - [[pattern-low-high-3-3|저고 3:3]] — 57회
 - [[pattern-low-high-2-4|저고 2:4]] — 54회
 - [[pattern-odd-even-3-3|홀짝 3:3]] — 53회
 - [[pattern-ending-dup-2|끝수 중복 2개]] — 53회
-- [[pattern-odd-even-4-2|홀짝 4:2]] — 50회
+- [[pattern-odd-even-4-2|홀짝 4:2]] — 51회
 - [[pattern-sum-120-149|번호합 120-149]] — 49회
 
 ## 자주 같이 나온 번호
@@ -30,9 +30,9 @@ aliases: ["43", "43번"]
 - [[number-15]] — 24회
 - [[number-19]] — 24회
 - [[number-30]] — 23회
+- [[number-39]] — 23회
 - [[number-12]] — 23회
 - [[number-31]] — 23회
-- [[number-39]] — 22회
 
 ## 관련
 - [[lotto-history-knowledge-summary]]

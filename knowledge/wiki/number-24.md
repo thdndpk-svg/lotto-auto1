@@ -1,20 +1,20 @@
 ---
 type: entity
-created: 2026-12-09
-updated: 2026-12-09
+created: 2026-12-16
+updated: 2026-12-16
 sources: ["data/lotto.csv"]
 aliases: ["24", "24번"]
 ---
 
 # 24번
 
-- 전체 출현: 169회
-- 최근 출현: 3회
-- 지식그물 점수: 53.76
+- 전체 출현: 170회
+- 최근 출현: 4회
+- 지식그물 점수: 57.26
 
 ## 자주 연결된 패턴
-- [[pattern-consecutive-0|연속수 0개]] — 88회
-- [[pattern-ending-dup-1|끝수 중복 1개]] — 77회
+- [[pattern-consecutive-0|연속수 0개]] — 89회
+- [[pattern-ending-dup-1|끝수 중복 1개]] — 78회
 - [[pattern-sum-120-149|번호합 120-149]] — 69회
 - [[pattern-odd-even-3-3|홀짝 3:3]] — 63회
 - [[pattern-low-high-2-4|저고 2:4]] — 60회
@@ -32,7 +32,7 @@ aliases: ["24", "24번"]
 - [[number-16]] — 26회
 - [[number-44]] — 26회
 - [[number-15]] — 23회
-- [[number-30]] — 22회
+- [[number-33]] — 22회
 
 ## 관련
 - [[lotto-history-knowledge-summary]]

@@ -1,7 +1,7 @@
 ---
 type: concept
-created: 2026-12-09
-updated: 2026-12-09
+created: 2026-12-16
+updated: 2026-12-16
 sources: ["data/lotto.csv"]
 aliases: ["저고 3:3"]
 ---
@@ -9,7 +9,7 @@ aliases: ["저고 3:3"]
 # 저고 3:3
 
 - 전체 출현: 414회
-- 최근 출현: 9회
+- 최근 출현: 8회
 
 ## 강하게 연결된 번호
 - [[number-13|13번]] — 69회

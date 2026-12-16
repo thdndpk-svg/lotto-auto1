@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T15:47:11",
+  "updated_at": "2026-12-16T14:00:15",
   "observation_count": 23,
   "number_bias": {
     "1": -0.0403,
@@ -231,26 +231,26 @@
     "knowledge_net": -0.9146
   },
   "strategy_bias": {
-    "ending": 0.2953,
-    "front": 0.0232,
-    "knowledge": -0.0223,
-    "overdue": 0.0482,
-    "recent": -0.0596,
-    "shape": 0.1681,
-    "skip": -0.0374,
-    "consecutive": 0.4185,
-    "low_high": 0.3431,
-    "odd_even": 0.2109,
+    "ending": 0.2978,
+    "frequency": -0.0134,
+    "knowledge": -0.0267,
+    "overdue": 0.0585,
+    "recent": -0.0723,
+    "shape": 0.1701,
+    "skip": -0.0533,
+    "consecutive": 0.4213,
+    "low_high": 0.3132,
+    "odd_even": 0.2139,
     "pair": 0.648,
-    "recent_hot": -0.2013,
-    "sum": 0.1531
+    "recent_hot": -0.229,
+    "sum": 0.1309
   },
   "strategy_audit": {
-    "generated_at": "2026-12-09T16:01:44",
+    "generated_at": "2026-12-16T14:00:15",
     "sample": 100,
     "draws": [
-      1154,
-      1253
+      1155,
+      1254
     ],
     "top_n": 15,
     "baseline_hits": 2.0,
@@ -258,74 +258,74 @@
       "ending": {
         "type": "combo",
         "samples": 100,
-        "avg_fit": 0.727,
+        "avg_fit": 0.732,
         "recent_fit": 0.765,
         "baseline_fit": 0.52,
-        "bias": 0.2947
+        "bias": 0.2991
       },
       "frequency": {
         "type": "number",
         "samples": 100,
-        "avg_hits": 1.92,
-        "recent_hits": 2.3,
+        "avg_hits": 1.93,
+        "recent_hits": 2.0,
         "baseline_hits": 2.0,
-        "bias": -0.0069
+        "bias": -0.0206
       },
       "front": {
         "type": "combo",
         "samples": 100,
-        "avg_fit": 0.535,
-        "recent_fit": 0.553,
+        "avg_fit": 0.527,
+        "recent_fit": 0.462,
         "baseline_fit": 0.52,
-        "bias": 0.0277
+        "bias": -0.0156
       },
       "knowledge": {
         "type": "combo",
         "samples": 100,
         "avg_fit": 0.498,
-        "recent_fit": 0.516,
+        "recent_fit": 0.499,
         "baseline_fit": 0.52,
-        "bias": -0.0223
+        "bias": -0.029
       },
       "overdue": {
         "type": "number",
         "samples": 100,
-        "avg_hits": 2.17,
-        "recent_hits": 2.1,
+        "avg_hits": 2.18,
+        "recent_hits": 2.2,
         "baseline_hits": 2.0,
-        "bias": 0.0556
+        "bias": 0.0641
       },
       "recent": {
         "type": "number",
         "samples": 100,
         "avg_hits": 1.75,
-        "recent_hits": 2.2,
+        "recent_hits": 1.9,
         "baseline_hits": 2.0,
-        "bias": -0.0625
+        "bias": -0.0792
       },
       "same_date": {
         "type": "number",
         "samples": 100,
-        "avg_hits": 2.04,
-        "recent_hits": 1.8,
+        "avg_hits": 2.03,
+        "recent_hits": 1.7,
         "baseline_hits": 2.0,
-        "bias": 0.0007
+        "bias": -0.0078
       },
       "shape": {
         "type": "combo",
         "samples": 100,
-        "avg_fit": 0.633,
-        "recent_fit": 0.672,
+        "avg_fit": 0.635,
+        "recent_fit": 0.676,
         "baseline_fit": 0.52,
-        "bias": 0.1678
+        "bias": 0.1712
       },
       "skip": {
         "type": "number",
         "samples": 100,
-        "avg_hits": 1.81,
-        "recent_hits": 2.3,
+        "avg_hits": 1.79,
+        "recent_hits": 2.0,
         "baseline_hits": 2.0,
-        "bias": -0.0393
+        "bias": -0.0618
       },
       "consecutive": {
         "type": "combo",
@@ -338,18 +338,18 @@
       "low_high": {
         "type": "combo",
         "samples": 100,
-        "avg_fit": 0.748,
-        "recent_fit": 0.841,
+        "avg_fit": 0.738,
+        "recent_fit": 0.745,
         "baseline_fit": 0.52,
-        "bias": 0.3436
+        "bias": 0.2971
       },
       "odd_even": {
         "type": "combo",
         "samples": 100,
-        "avg_fit": 0.67,
-        "recent_fit": 0.672,
+        "avg_fit": 0.678,
+        "recent_fit": 0.684,
         "baseline_fit": 0.52,
-        "bias": 0.2036
+        "bias": 0.2155
       },
       "pair": {
         "type": "combo",
@@ -363,17 +363,17 @@
         "type": "combo",
         "samples": 100,
         "avg_fit": 0.335,
-        "recent_fit": 0.45,
+        "recent_fit": 0.35,
         "baseline_fit": 0.52,
-        "bias": -0.205
+        "bias": -0.2439
       },
       "sum": {
         "type": "combo",
         "samples": 100,
-        "avg_fit": 0.647,
-        "recent_fit": 0.616,
+        "avg_fit": 0.637,
+        "recent_fit": 0.536,
         "baseline_fit": 0.52,
-        "bias": 0.1594
+        "bias": 0.1189
       }
     }
   },

@@ -1,7 +1,7 @@
 ---
 type: entity
-created: 2026-12-09
-updated: 2026-12-09
+created: 2026-12-16
+updated: 2026-12-16
 sources: ["data/lotto.csv"]
 aliases: ["04", "4번"]
 ---
@@ -10,7 +10,7 @@ aliases: ["04", "4번"]
 
 - 전체 출현: 164회
 - 최근 출현: 2회
-- 지식그물 점수: 49.03
+- 지식그물 점수: 48.77
 
 ## 자주 연결된 패턴
 - [[pattern-front-04|앞번호 04번]] — 107회

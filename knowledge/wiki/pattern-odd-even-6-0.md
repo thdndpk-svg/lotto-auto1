@@ -1,7 +1,7 @@
 ---
 type: concept
-created: 2026-12-09
-updated: 2026-12-09
+created: 2026-12-16
+updated: 2026-12-16
 sources: ["data/lotto.csv"]
 aliases: ["홀짝 6:0"]
 ---
@@ -9,7 +9,7 @@ aliases: ["홀짝 6:0"]
 # 홀짝 6:0
 
 - 전체 출현: 19회
-- 최근 출현: 1회
+- 최근 출현: 0회
 
 ## 강하게 연결된 번호
 - [[number-43|43번]] — 9회

@@ -1,20 +1,20 @@
 ---
 type: entity
-created: 2026-12-09
-updated: 2026-12-09
+created: 2026-12-16
+updated: 2026-12-16
 sources: ["data/lotto.csv"]
 aliases: ["36", "36번"]
 ---
 
 # 36번
 
-- 전체 출현: 166회
-- 최근 출현: 2회
-- 지식그물 점수: 49.72
+- 전체 출현: 167회
+- 최근 출현: 3회
+- 지식그물 점수: 53.39
 
 ## 자주 연결된 패턴
-- [[pattern-consecutive-0|연속수 0개]] — 84회
-- [[pattern-ending-dup-1|끝수 중복 1개]] — 82회
+- [[pattern-consecutive-0|연속수 0개]] — 85회
+- [[pattern-ending-dup-1|끝수 중복 1개]] — 83회
 - [[pattern-low-high-2-4|저고 2:4]] — 67회
 - [[pattern-sum-120-149|번호합 120-149]] — 66회
 - [[pattern-consecutive-1|연속수 1개]] — 63회
@@ -26,13 +26,13 @@ aliases: ["36", "36번"]
 
 ## 자주 같이 나온 번호
 - [[number-25]] — 27회
+- [[number-39]] — 26회
 - [[number-16]] — 25회
-- [[number-39]] — 25회
 - [[number-27]] — 25회
 - [[number-17]] — 24회
 - [[number-07]] — 24회
+- [[number-33]] — 24회
 - [[number-26]] — 23회
-- [[number-21]] — 23회
 
 ## 관련
 - [[lotto-history-knowledge-summary]]
