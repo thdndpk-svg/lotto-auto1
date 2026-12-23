@@ -1,26 +1,26 @@
 ---
 type: entity
-created: 2026-12-16
-updated: 2026-12-16
+created: 2026-12-23
+updated: 2026-12-23
 sources: ["data/lotto.csv"]
 aliases: ["04", "4번"]
 ---
 
 # 04번
 
-- 전체 출현: 164회
-- 최근 출현: 2회
-- 지식그물 점수: 48.77
+- 전체 출현: 165회
+- 최근 출현: 3회
+- 지식그물 점수: 52.34
 
 ## 자주 연결된 패턴
-- [[pattern-front-04|앞번호 04번]] — 107회
-- [[pattern-consecutive-0|연속수 0개]] — 76회
-- [[pattern-ending-dup-1|끝수 중복 1개]] — 70회
+- [[pattern-front-04|앞번호 04번]] — 108회
+- [[pattern-consecutive-0|연속수 0개]] — 77회
+- [[pattern-ending-dup-1|끝수 중복 1개]] — 71회
 - [[pattern-consecutive-1|연속수 1개]] — 67회
-- [[pattern-odd-even-3-3|홀짝 3:3]] — 58회
-- [[pattern-sum-120-149|번호합 120-149]] — 57회
+- [[pattern-odd-even-3-3|홀짝 3:3]] — 59회
+- [[pattern-sum-120-149|번호합 120-149]] — 58회
 - [[pattern-sum-090-119|번호합 090-119]] — 55회
-- [[pattern-low-high-3-3|저고 3:3]] — 54회
+- [[pattern-low-high-3-3|저고 3:3]] — 55회
 - [[pattern-odd-even-2-4|홀짝 2:4]] — 52회
 - [[pattern-low-high-4-2|저고 4:2]] — 46회
 
@@ -28,8 +28,8 @@ aliases: ["04", "4번"]
 - [[number-20]] — 26회
 - [[number-33]] — 26회
 - [[number-26]] — 25회
+- [[number-16]] — 24회
 - [[number-40]] — 24회
-- [[number-16]] — 23회
 - [[number-10]] — 23회
 - [[number-17]] — 22회
 - [[number-03]] — 22회

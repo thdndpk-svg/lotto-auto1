@@ -1,7 +1,7 @@
 ---
 type: entity
-created: 2026-12-16
-updated: 2026-12-16
+created: 2026-12-23
+updated: 2026-12-23
 sources: ["data/lotto.csv"]
 aliases: ["01", "1번"]
 ---
@@ -10,7 +10,7 @@ aliases: ["01", "1번"]
 
 - 전체 출현: 172회
 - 최근 출현: 2회
-- 지식그물 점수: 50.60
+- 지식그물 점수: 51.60
 
 ## 자주 연결된 패턴
 - [[pattern-front-01|앞번호 01번]] — 172회

@@ -1,7 +1,7 @@
 ---
 type: concept
-created: 2026-12-16
-updated: 2026-12-16
+created: 2026-12-23
+updated: 2026-12-23
 sources: ["data/lotto.csv"]
 aliases: ["앞번호 14번"]
 ---

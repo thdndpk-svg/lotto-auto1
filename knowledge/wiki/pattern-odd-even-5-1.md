@@ -1,7 +1,7 @@
 ---
 type: concept
-created: 2026-12-16
-updated: 2026-12-16
+created: 2026-12-23
+updated: 2026-12-23
 sources: ["data/lotto.csv"]
 aliases: ["홀짝 5:1"]
 ---
@@ -9,7 +9,7 @@ aliases: ["홀짝 5:1"]
 # 홀짝 5:1
 
 - 전체 출현: 99회
-- 최근 출현: 1회
+- 최근 출현: 0회
 
 ## 강하게 연결된 번호
 - [[number-13|13번]] — 31회

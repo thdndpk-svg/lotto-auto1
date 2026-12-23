@@ -1,7 +1,7 @@
 ---
 type: concept
-created: 2026-12-16
-updated: 2026-12-16
+created: 2026-12-23
+updated: 2026-12-23
 sources: ["data/lotto.csv"]
 aliases: ["선패턴 RS1 > LD4 > LD4 > RD6 > LD4"]
 ---
@@ -9,7 +9,7 @@ aliases: ["선패턴 RS1 > LD4 > LD4 > RD6 > LD4"]
 # 선패턴 RS1 > LD4 > LD4 > RD6 > LD4
 
 - 전체 출현: 2회
-- 최근 출현: 1회
+- 최근 출현: 0회
 
 ## 강하게 연결된 번호
 - [[number-39|39번]] — 2회

@@ -1,7 +1,7 @@
 ---
 type: concept
-created: 2026-12-16
-updated: 2026-12-16
+created: 2026-12-23
+updated: 2026-12-23
 sources: ["data/lotto.csv"]
 aliases: ["저고 4:2"]
 ---
@@ -9,7 +9,7 @@ aliases: ["저고 4:2"]
 # 저고 4:2
 
 - 전체 출현: 284회
-- 최근 출현: 5회
+- 최근 출현: 4회
 
 ## 강하게 연결된 번호
 - [[number-11|11번]] — 65회

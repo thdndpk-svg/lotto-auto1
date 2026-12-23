@@ -1,14 +1,14 @@
 ---
 type: concept
-created: 2026-12-16
-updated: 2026-12-16
+created: 2026-12-23
+updated: 2026-12-23
 sources: ["data/lotto.csv"]
 aliases: ["번호합 120-149"]
 ---
 
 # 번호합 120-149
 
-- 전체 출현: 465회
+- 전체 출현: 466회
 - 최근 출현: 10회
 
 ## 강하게 연결된 번호

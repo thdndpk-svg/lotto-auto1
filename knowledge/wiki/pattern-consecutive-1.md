@@ -1,7 +1,7 @@
 ---
 type: concept
-created: 2026-12-16
-updated: 2026-12-16
+created: 2026-12-23
+updated: 2026-12-23
 sources: ["data/lotto.csv"]
 aliases: ["연속수 1개"]
 ---
@@ -9,7 +9,7 @@ aliases: ["연속수 1개"]
 # 연속수 1개
 
 - 전체 출현: 493회
-- 최근 출현: 10회
+- 최근 출현: 9회
 
 ## 강하게 연결된 번호
 - [[number-18|18번]] — 78회

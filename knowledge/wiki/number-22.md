@@ -1,7 +1,7 @@
 ---
 type: entity
-created: 2026-12-16
-updated: 2026-12-16
+created: 2026-12-23
+updated: 2026-12-23
 sources: ["data/lotto.csv"]
 aliases: ["22", "22번"]
 ---
@@ -10,7 +10,7 @@ aliases: ["22", "22번"]
 
 - 전체 출현: 148회
 - 최근 출현: 3회
-- 지식그물 점수: 47.39
+- 지식그물 점수: 48.04
 
 ## 자주 연결된 패턴
 - [[pattern-consecutive-0|연속수 0개]] — 68회

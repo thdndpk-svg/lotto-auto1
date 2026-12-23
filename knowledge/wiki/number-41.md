@@ -1,7 +1,7 @@
 ---
 type: entity
-created: 2026-12-16
-updated: 2026-12-16
+created: 2026-12-23
+updated: 2026-12-23
 sources: ["data/lotto.csv"]
 aliases: ["41", "41번"]
 ---
@@ -10,7 +10,7 @@ aliases: ["41", "41번"]
 
 - 전체 출현: 153회
 - 최근 출현: 3회
-- 지식그물 점수: 49.73
+- 지식그물 점수: 49.65
 
 ## 자주 연결된 패턴
 - [[pattern-ending-dup-1|끝수 중복 1개]] — 76회
